@@ -1,4 +1,4 @@
-# poison-guard
+# Poison Guard
 
 **Finds address poisoning on Solana: lookalike addresses that imitate the wallets you pay, before you send money to one.**
 
