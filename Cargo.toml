@@ -1,0 +1,19 @@
+[package]
+name = "poison-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Finds address poisoning on Solana: lookalike addresses that imitate the wallets you pay."
+license = "MIT"
+repository = "https://github.com/nensinga/poison-guard"
+keywords = ["solana", "security", "address-poisoning", "crypto", "wallet"]
+categories = ["command-line-utilities", "cryptography::cryptocurrencies"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+
+[profile.release]
+lto = true
+strip = true

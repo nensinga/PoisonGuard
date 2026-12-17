@@ -1,0 +1,10 @@
+{
+  "telegram_chat_id": "123456789",
+  "poll_seconds": 15,
+  "history": 1000,
+  "state_file": "poison-guard.state.json",
+  "wallets": [
+    {"name": "Treasury", "address": "PASTE_A_WALLET_ADDRESS"},
+    {"name": "Payroll", "address": "PASTE_ANOTHER_WALLET_ADDRESS"}
+  ]
+}
